@@ -4,14 +4,15 @@ The same library as the desktop app, served as JSON over HTTP. Books and magazin
 live in one catalogue, members borrow and return them, and a late return comes back
 with the fee worked out for that item kind.
 
-The Java app in the parent folder is untouched: this is a separate Django project in
-its own folder, so the OOP deliverable still runs exactly as before.
+It mirrors the Java Swing library app written for the OOP course
+(https://github.com/mahmoud7refaat/library-management-system). That repository stays a
+pure Java project; the API lives here on its own.
 
 ---
 
 ## 1. Run it
 
-From this folder (`django-api/`):
+From the root of this repository:
 
 ```bash
 python -m venv .venv
